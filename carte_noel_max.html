@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Joyeux Noël, Maxence !</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lato:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div class="scene" id="scene">
+        <section class="envelope-stage" id="envelope-stage" aria-label="Enveloppe de Noël pour Maxence">
+            <div class="envelope">
+                <div class="back"></div>
+                <div class="letter" aria-hidden="true">
+                    <p>Joyeux Noël</p><span>Maxence</span>
+                </div>
+                <div class="flap left"></div>
+                <div class="flap right"></div>
+                <div class="flap bottom">
+                    <p>Pour Maxence</p>
+                </div>
+                <div class="flap top" id="flap-top"></div>
+                <div class="seal" aria-hidden="true"><span>M</span></div>
+                <div class="stamp-group" aria-hidden="true">
+                    <div class="postmark">
+                        <span>NOËL</span>
+                        <span class="postmark-year">2026</span>
+                    </div>
+                    <div class="stamp">
+                        <div class="stamp-inner">
+                            <svg class="stamp-tree" viewBox="0 0 36 42" fill="none">
+                                <path d="M18 3l1.3 3.4L23 7.5l-3.7 1.1L18 12l-1.3-3.4L13 7.5l3.7-1.1L18 3z"
+                                    fill="#c9a255" />
+                                <path d="M18 11l-7 10h3.5L9.5 28H14l-5 7h18l-5-7h4.5l-5-7H25l-7-10z" fill="#17362b" />
+                                <rect x="16" y="35" width="4" height="4.5" rx="0.6" fill="#6d4c2d" />
+                            </svg>
+                            <span class="stamp-text">JOYEUX NOËL</span>
+                            <span class="stamp-value">25 DÉC</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tear" id="tear">
+                    <div class="seam"></div>
+                    <div class="strip">Glisser pour déchirer</div>
+                    <div class="tab" aria-hidden="true">→</div>
+                    <button type="button" class="handle" id="handle" role="slider"
+                        aria-label="Glisser vers la droite pour ouvrir l'enveloppe" aria-valuemin="0"
+                        aria-valuemax="100" aria-valuenow="0"></button>
+                </div>
+            </div>
+            <p class="hint">Tire la languette vers la droite</p>
+        </section>
+
+        <section class="card-stage" id="card-stage" aria-hidden="true">
+            <main class="card">
+                <p class="subtitle">Meilleurs vœux</p>
+                <h1>Joyeux Noël</h1>
+                <p class="recipient">Maxence</p>
+                <p class="message">En cette belle période de fêtes, je te souhaite des moments remplis de joie, de
+                    chaleur et de bonheur entouré de ceux que tu aimes. Merci de m'avoir aidé pendant cette année et de
+                    m'avoir accepté comme je suis. Je te souhaite un joyeux Noël et une bonne année 2027.</p>
+                <p class="signature">Chaleureusement,<span>Ton prénom</span></p>
+            </main>
+            <button type="button" class="replay" id="replay">Revoir l'enveloppe</button>
+        </section>
+    </div>
+</body>
+
+</html>
